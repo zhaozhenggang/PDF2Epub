@@ -1,0 +1,5 @@
+[project]
+name = "PDF2Epub"
+requires-python = ">=3.12"
+description = "A tool to convert PDF files to EPUB format"
+readme = "README.md"

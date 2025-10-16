@@ -19,7 +19,7 @@ PDF2Epub是一个基于大模型OCR功能的PDF转EPUB工具，专为中文PDF�
 
 ## 系统要求
 
-- Python 3.8+
+- Python 3.12+
 - 支持的操作系统：
   - Windows 10/11
   - Linux (Ubuntu 20.04+, CentOS 8+, 等)
@@ -29,7 +29,7 @@ PDF2Epub是一个基于大模型OCR功能的PDF转EPUB工具，专为中文PDF�
 
 ### 依赖项
 
-- Python 3.8+
+- Python 3.12+
 - OpenCV
 - NumPy
 - Pillow
